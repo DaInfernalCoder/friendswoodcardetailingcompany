@@ -1,22 +1,16 @@
 # Friendswood Mobile Car Detailing Company
 
-> Appointment-based mobile car detailing in Friendswood, Texas.
+> Mobile car detailing in Friendswood, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
 
-## Primary pages
-- [Homepage](https://friendswoodcardetailingcompany.us/): Business, service, pricing, process, and contact information.
-- [Services](https://friendswoodcardetailingcompany.us/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://friendswoodcardetailingcompany.us/#local-detailing): How mobile detailing works in Friendswood.
-
-## Verified business facts
-- Business name: Friendswood Mobile Car Detailing Company
-- Primary service area: Friendswood, Texas
-- Telephone: +1 346-724-2993
-- Service: Appointment-based mobile car detailing
+## Business facts
+- Name: Friendswood Mobile Car Detailing Company
+- Address: 401 S Friendswood Dr, Friendswood, TX 77546
+- Phone: +1 346-724-2993
 - Booking: https://friendswoodcardetailingcompany.us/scheduling
-- Google review profile: https://g.page/r/CX_oWRgSsveZEBM/review
+- Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Pages
+- [Home](https://friendswoodcardetailingcompany.us/)
 - [Services](https://friendswoodcardetailingcompany.us/services/)
 - [Interior Car Detailing](https://friendswoodcardetailingcompany.us/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://friendswoodcardetailingcompany.us/services/exterior-car-detailing/)
@@ -24,4 +18,3 @@
 - [Headlight Restoration & Polishing](https://friendswoodcardetailingcompany.us/services/headlight-restoration/)
 - [About](https://friendswoodcardetailingcompany.us/about/)
 - [Contact](https://friendswoodcardetailingcompany.us/contact/)
-<!-- SEO-NEXT:END -->
