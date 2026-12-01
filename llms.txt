@@ -1,20 +1,39 @@
 # Friendswood Mobile Car Detailing Company
 
-> Mobile car detailing in Friendswood, Texas: interior detailing, exterior hand wash, mobile car wash and headlight polishing. Call or book online.
+> Mobile car detailing in Friendswood, Texas, serving Friendswood, League City, Webster and Dickinson: interior detailing, exterior hand wash, mobile car wash and headlight restoration at your address. Call or book online.
 
 ## Business facts
 - Name: Friendswood Mobile Car Detailing Company
 - Address: 401 S Friendswood Dr, Friendswood, TX 77546
 - Phone: +1 346-724-2993
 - Booking: https://friendswoodcardetailingcompany.us/scheduling
+- Services: interior car detailing, exterior car detailing, mobile car wash, headlight restoration
 - Pricing: Basic Detail $200, Premium Detail $250, Exterior Wash add-on $50
+- Service areas: Friendswood, League City, Webster, Dickinson
 
-## Pages
-- [Home](https://friendswoodcardetailingcompany.us/)
-- [Services](https://friendswoodcardetailingcompany.us/services/)
+## Services
 - [Interior Car Detailing](https://friendswoodcardetailingcompany.us/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://friendswoodcardetailingcompany.us/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://friendswoodcardetailingcompany.us/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://friendswoodcardetailingcompany.us/services/headlight-restoration/)
+
+## Locations
+- [Friendswood, TX](https://friendswoodcardetailingcompany.us/locations/friendswood-tx/)
+- [League City, TX](https://friendswoodcardetailingcompany.us/locations/league-city-tx/)
+- [Webster, TX](https://friendswoodcardetailingcompany.us/locations/webster-tx/)
+- [Dickinson, TX](https://friendswoodcardetailingcompany.us/locations/dickinson-tx/)
+
+## Company
+- [Home](https://friendswoodcardetailingcompany.us/)
 - [About](https://friendswoodcardetailingcompany.us/about/)
+- [Reviews](https://friendswoodcardetailingcompany.us/reviews/)
+- [Gallery](https://friendswoodcardetailingcompany.us/gallery/)
+- [FAQ](https://friendswoodcardetailingcompany.us/faq/)
 - [Contact](https://friendswoodcardetailingcompany.us/contact/)
+
+## Blog
+- [Blog](https://friendswoodcardetailingcompany.us/blog/)
+- [Washing a car in humid Gulf Coast weather: what to do differently](https://friendswoodcardetailingcompany.us/blog/washing-car-humid-gulf-coast/)
+- [Cloudy headlights: when polishing works and when to replace](https://friendswoodcardetailingcompany.us/blog/hazy-headlights-polish-or-replace/)
+- [Detailing a car before you sell it: a practical checklist](https://friendswoodcardetailingcompany.us/blog/sell-car-detail-checklist/)
+- [How to keep a car clean between details: ten habits that work](https://friendswoodcardetailingcompany.us/blog/how-to-keep-car-clean-between-details/)

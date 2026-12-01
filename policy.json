@@ -5,8 +5,16 @@
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -15,6 +23,10 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       }
@@ -39,6 +51,7 @@
   "files": [
     "/404.html",
     "/about/index.html",
+    "/assets/apple-touch-icon.png",
     "/assets/favicon.svg",
     "/assets/friendswood-buffer-door.jpg",
     "/assets/friendswood-cloth-wipe.jpg",
@@ -49,9 +62,39 @@
     "/assets/friendswood-soap-handle.jpg",
     "/assets/friendswood-window-wash.jpg",
     "/assets/logo.svg",
+    "/blog/hazy-headlights-polish-or-replace/index.html",
+    "/blog/how-to-keep-car-clean-between-details/index.html",
+    "/blog/index.html",
+    "/blog/sell-car-detail-checklist/index.html",
+    "/blog/washing-car-humid-gulf-coast/index.html",
+    "/c546c88e4e8b7b3e233c61e6045848ef.txt",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
+    "/locations/dickinson-tx/exterior-car-detailing-dickinson/index.html",
+    "/locations/dickinson-tx/headlight-restoration-dickinson/index.html",
+    "/locations/dickinson-tx/index.html",
+    "/locations/dickinson-tx/interior-car-detailing-dickinson/index.html",
+    "/locations/dickinson-tx/mobile-car-wash-dickinson/index.html",
+    "/locations/friendswood-tx/exterior-car-detailing-friendswood/index.html",
+    "/locations/friendswood-tx/headlight-restoration-friendswood/index.html",
+    "/locations/friendswood-tx/index.html",
+    "/locations/friendswood-tx/interior-car-detailing-friendswood/index.html",
+    "/locations/friendswood-tx/mobile-car-wash-friendswood/index.html",
+    "/locations/index.html",
+    "/locations/league-city-tx/exterior-car-detailing-league-city/index.html",
+    "/locations/league-city-tx/headlight-restoration-league-city/index.html",
+    "/locations/league-city-tx/index.html",
+    "/locations/league-city-tx/interior-car-detailing-league-city/index.html",
+    "/locations/league-city-tx/mobile-car-wash-league-city/index.html",
+    "/locations/webster-tx/exterior-car-detailing-webster/index.html",
+    "/locations/webster-tx/headlight-restoration-webster/index.html",
+    "/locations/webster-tx/index.html",
+    "/locations/webster-tx/interior-car-detailing-webster/index.html",
+    "/locations/webster-tx/mobile-car-wash-webster/index.html",
+    "/reviews/index.html",
     "/robots.txt",
     "/script.js",
     "/services/exterior-car-detailing/index.html",
